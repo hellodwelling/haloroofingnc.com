@@ -1,0 +1,1 @@
+import{E as l}from"./EmbeddedInBlock.1UQGn6o8.js";import"./jsx-runtime.D_zvdyIk.js";import"./PlatformIcon.DELJMwlY.js";import"./types.DL00tS_N.js";import"./ReviewCard.DJ6UBkLZ.js";import"./index.BgGurwQd.js";import"./IconStarFilled.D5LNabCX.js";import"./createReactComponent.BMPWmQe-.js";import"./_block_.17e60a0b.BZaouR2T.js";export{l as default};

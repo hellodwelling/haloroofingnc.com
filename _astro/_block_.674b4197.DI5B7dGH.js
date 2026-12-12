@@ -1,0 +1,1 @@
+const t="_root_16h3h_8",o="_content_16h3h_15",s="_dismissButton_16h3h_25",_="_icon_16h3h_29",n="_textGroup_16h3h_43",e="_text_16h3h_43",h="_body_16h3h_67",c="_attributes_16h3h_75",i="_attributesItem_16h3h_85",u="_buttons_16h3h_97",r={root:t,content:o,dismissButton:s,icon:_,textGroup:n,text:e,body:h,attributes:c,attributesItem:i,buttons:u};export{r as s};
